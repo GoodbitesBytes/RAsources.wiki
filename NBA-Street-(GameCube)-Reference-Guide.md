@@ -1,12 +1,21 @@
-// Data Key:
+## Data Key:
+---
+
+0x00
 
 +0x0029cdb2= [8-bit] (Right) Enemy team selected
+
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
 
+
  ─ Teams ─
+
 0x00=atlanta
+
 0x01=boston celtics
+
 0x02=charlotte
+
 0x03=chicago
 0x04=cleveland
 0x05=dallas
