@@ -5,8 +5,8 @@
 +0x0029cdb2= [8-bit] (Right) Enemy team selected
 <br>
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
-<br>
-# Team ID Values
+
+# - Team ID Values -
 <br>
 0x00=atlanta
 <br>
