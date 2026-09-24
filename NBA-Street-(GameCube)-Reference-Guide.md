@@ -7,56 +7,95 @@
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
 
 ## Team ID Values
-
 0x00=atlanta
-
+<br>
 0x01=boston celtics
-
+<br>
 0x02=charlotte
-
+<br>
 0x03=chicago
-
+<br>
 0x04=cleveland
+<br>
 0x05=dallas
+<br>
 0x06=denver
+<br>
 0x07=detroit
+<br>
 0x08=golden state
+<br>
 0x09=houston
+<br>
 0x0a=indiana
+<br>
 0x0b=la clippers
+<br>
 0x0c=la lakers
+<br>
 0x0d=memphis
+<br>
 0x0e=miami
+<br>
 0x0f=milwaukee
+<br>
 0x10=minnesota
+<br>
 0x11=new jersey nets
+<br>
 0x12=new york knicks
+<br>
 0x13=orlando magic
+<br>
 0x14=philadelphia 76ers
+<br>
 0x15=phoenix suns
+<br>
 0x16=portland blazers
+<br>
 0x17=sacramento kings
+<br>
 0x18=san antonio spurs
+<br>
 0x19=seattle sonics
+<br>
 0x1a=toronto raptors
+<br>
 0x1b=utah jazz
+<br>
 0x1c=washington
+<br>
 0x1d=
+<br>
 0x1e=
+<br>
 0x1f=
+<br>
 0x20=biggs (challenge 1) team
+<br>
 0x21=
+<br>
 0x22=
+<br>
 0x23=user team (team 1P)
+<br>
 0x24=
+<br>
 0x25=team challenger
+<br>
 0x26=street legends
+<br>
 0x27=team big (ea sports big)
+<br>
 0x28=
+<br>
 0x29=team 3lw
+<br>
 0x2a=team nyc (nyc legends)
 
-
+# Mode
+0x00
+<br>
 +0x0029cda4= [32-bit BE] Mode
 
 
