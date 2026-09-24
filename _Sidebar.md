@@ -2,7 +2,6 @@
 
 - [[Home]]
 
-## Guides
+## Reference Guides
 
-- [[Reference Guides]]
-  - [[GameCube (GC)]]
+- [[GameCube (GC)]]
