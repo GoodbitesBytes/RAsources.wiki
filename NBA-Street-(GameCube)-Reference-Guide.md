@@ -97,6 +97,19 @@
 0x00
 <br>
 +0x0029cda4= [32-bit BE] Mode
+<br>
+0x00=Intro and Loading
+<br>
+0x01=Demo
+<br>
+0x02=City Circuit
+<br>
+0x03=Hold the Court
+<br>
+0x04=Street School
+<br>
+0xff=Misc. Loading
+
 
 
 +0x0029cda6= [16-bit BE] (Right) Enemy chosen slot 1 Char ID
