@@ -5,3 +5,4 @@
 ## Guides
 
 - [[Reference Guides]]
+  - [[GameCube (GC)]]
