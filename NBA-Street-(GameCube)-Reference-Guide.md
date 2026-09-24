@@ -1,0 +1,126 @@
+// Data Key:
+
++0x0029cdb2= [8-bit] (Right) Enemy team selected
++0x0029cdb3= [8-bit] (left) Player 1 Team selected
+
+ ─ Teams ─
+0x00=atlanta
+0x01=boston celtics
+0x02=charlotte
+0x03=chicago
+0x04=cleveland
+0x05=dallas
+0x06=denver
+0x07=detroit
+0x08=golden state
+0x09=houston
+0x0a=indiana
+0x0b=la clippers
+0x0c=la lakers
+0x0d=memphis
+0x0e=miami
+0x0f=milwaukee
+0x10=minnesota
+0x11=new jersey nets
+0x12=new york knicks
+0x13=orlando magic
+0x14=philadelphia 76ers
+0x15=phoenix suns
+0x16=portland blazers
+0x17=sacramento kings
+0x18=san antonio spurs
+0x19=seattle sonics
+0x1a=toronto raptors
+0x1b=utah jazz
+0x1c=washington
+0x1d=
+0x1e=
+0x1f=
+0x20=biggs (challenge 1) team
+0x21=
+0x22=
+0x23=user team (team 1P)
+0x24=
+0x25=team challenger
+0x26=street legends
+0x27=team big (ea sports big)
+0x28=
+0x29=team 3lw
+0x2a=team nyc (nyc legends)
+
+
++0x0029cda4= [32-bit BE] Mode
+
+
++0x0029cda6= [16-bit BE] (Right) Enemy chosen slot 1 Char ID
++0x0029cdaa= [16-bit BE] (Right) Enemy chosen slot 2 Char ID
++0x0029cda8= [16-bit BE] (Right) Enemy chosen slot 3 Char ID
++0x0029cdac= [16-bit BE] (Left) Player chosen slot 1 Char ID
++0x0029cdae= [16-bit BE] (Left) Player chosen slot 2 Char ID
++0x0029cdb0= [16-bit BE] (Left) Player chosen slot 3 Char ID
+
++0x002abe7e= [16-bit BE] Current team Character 1 ID
+
+┌──────────────────────────────
+|      ─ Table of Characters ─
+├──────────────────────────────
+├── 0x00 = shareef abdur-rahim ──
+| atlanta
+| 6'9"
+| 230 lbs
+├── 0x01 = theo retliff ──
+| atlanta
+| 6'10"
+| 225 lbs
+├── 0x02 = jason terry
+| atlanta
+| 6'2"
+| 176 lbs
+├── 0x03 = toni kukoc
+| atlanta
+| 6'11"
+| 235 lbs
+├── 0x04 = alan henderson
+| atlanta
+| 6'9"
+| 235 lbs
+├── 0x05 = paul pierce
+| boston celtics
+| 6'6"
+| 230 lbs
+├── 0x06 = antoine walker
+| boston celtics
+| 6'9"
+| 245 lbs
+├── 0x07 = kenny anderson
+| boston celtics
+| 6'1"
+| 168 lbs
+├── 0x08 = tony battie
+| boston celtics
+| 6'11"
+| 240 lbs
+├── 0x09 = vitaly potapenko
+| boston celtics
+| 6'10"
+| 285 lbs
+├── 0x0a = jamal mashburn
+| charlotte
+| 6'8"
+| 247 lbs
+├── 0x0b = baron davis
+| charlotte
+| 6'3"
+| 223 lbs
+├── 0x0c = p.j. brown
+| charlotte
+| 6'11"
+| 239 lbs
+├── 0x0d = david wesley
+| charlotte
+| 6'1"
+| 203 lbs
+├── 0x0e = elden campbell
+| charlotte
+| 7'0"
+| 279 lbs
