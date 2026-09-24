@@ -2,9 +2,9 @@
 <br>
 0x00
 <br>
-+0x0029cdb2= [8-bit] (Right) Enemy team selected
++0x0029cdb2= [8-bit] Right Team selected
 <br>
-+0x0029cdb3= [8-bit] (left) Player 1 Team selected
++0x0029cdb3= [8-bit] Left Team selected
 
 ## Team ID Values
 0x00=atlanta
@@ -110,15 +110,23 @@
 <br>
 0xff=Misc. Loading
 
+## Character ID Values
 
-
-+0x0029cda6= [16-bit BE] (Right) Enemy chosen slot 1 Char ID
-+0x0029cdaa= [16-bit BE] (Right) Enemy chosen slot 2 Char ID
-+0x0029cda8= [16-bit BE] (Right) Enemy chosen slot 3 Char ID
-+0x0029cdac= [16-bit BE] (Left) Player chosen slot 1 Char ID
-+0x0029cdae= [16-bit BE] (Left) Player chosen slot 2 Char ID
-+0x0029cdb0= [16-bit BE] (Left) Player chosen slot 3 Char ID
-
+0x00
+<br>
++0x0029cda6= [16-bit BE] Right Team Char ID for slot 1
+<br>
++0x0029cdaa= [16-bit BE] Right Team Char ID for slot 2
+<br>
++0x0029cda8= [16-bit BE] Right Team Char ID for slot 3
+<br>
++0x0029cdac= [16-bit BE] Left Team Char ID for slot 1
+<br>
++0x0029cdae= [16-bit BE] Left Team Char ID for slot 2
+<br>
++0x0029cdb0= [16-bit BE] Left Team Char ID for slot 3
+<br>
+<br>
 +0x002abe7e= [16-bit BE] Current team Character 1 ID
 
 ┌──────────────────────────────
