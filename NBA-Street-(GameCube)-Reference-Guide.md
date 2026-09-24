@@ -6,7 +6,7 @@
 <br>
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
 <br>
-#  ─ Team ID Value ─
+# Team ID Values
 <br>
 0x00=atlanta
 <br>
