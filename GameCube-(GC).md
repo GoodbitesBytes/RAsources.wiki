@@ -1,0 +1,3 @@
+# Reference Guides
+## Nintendo
+- Gamecube
