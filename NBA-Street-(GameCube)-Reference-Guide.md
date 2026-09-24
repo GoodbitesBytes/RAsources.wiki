@@ -1,4 +1,4 @@
-## Data Key:
+# Data Key:
 <br>
 0x00
 <br>
@@ -6,7 +6,7 @@
 <br>
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
 
-# - Team ID Values -
+## Team ID Values
 <br>
 0x00=atlanta
 <br>
