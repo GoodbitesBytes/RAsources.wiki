@@ -7,14 +7,15 @@
 +0x0029cdb3= [8-bit] (left) Player 1 Team selected
 
 ## Team ID Values
-<br>
+
 0x00=atlanta
-<br>
+
 0x01=boston celtics
-<br>
+
 0x02=charlotte
-<br>
+
 0x03=chicago
+
 0x04=cleveland
 0x05=dallas
 0x06=denver
