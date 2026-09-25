@@ -7,19 +7,20 @@ RA Hash: 4bc25bfc8b6e80858170e9fee09a391f
 ## Teams
 0x00
 <br>
-+0x0029cdb2= [8-bit] Right Team selected
++0x0029cdb2 = [8-bit] Right Team selected
 <br>
-+0x0029cdb3= [8-bit] Left Team selected
++0x0029cdb3 = [8-bit] Left Team selected
 
 | | Teams Table | |
 | :---: | :---: | :---: |
 | **Icon** | **Team** | **Hex ID** |
-| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/a78de331-619e-4499-bce7-11669429f28e" /> | Atlanta Hawks | 0x00 |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/a78de331-619e-4499-bce7-11669429f28e" /> | Atlanta Hawks | 0x00 | 
+| <img width="64" height="64" alt="team bosston 64" src="https://github.com/user-attachments/assets/e076e199-f923-4ccc-9863-afe5f0951f00" /> | Boston Celtics |  0x01 |
 
 # Mode
 0x00
 <br>
-+0x0029cda4= [32-bit BE] Mode
++0x0029cda4 = [32-bit BE] Mode
 <br>
 0x00=Intro and Loading
 <br>
@@ -37,19 +38,19 @@ RA Hash: 4bc25bfc8b6e80858170e9fee09a391f
 
 0x00
 <br>
-+0x0029cda6= [16-bit BE] Right Team Char ID for slot 1
++0x0029cda6 = [16-bit BE] Right Team Char ID for slot 1
 <br>
-+0x0029cdaa= [16-bit BE] Right Team Char ID for slot 2
++0x0029cdaa = [16-bit BE] Right Team Char ID for slot 2
 <br>
-+0x0029cda8= [16-bit BE] Right Team Char ID for slot 3
++0x0029cda8 = [16-bit BE] Right Team Char ID for slot 3
 <br>
-+0x0029cdac= [16-bit BE] Left Team Char ID for slot 1
++0x0029cdac = [16-bit BE] Left Team Char ID for slot 1
 <br>
-+0x0029cdae= [16-bit BE] Left Team Char ID for slot 2
++0x0029cdae = [16-bit BE] Left Team Char ID for slot 2
 <br>
-+0x0029cdb0= [16-bit BE] Left Team Char ID for slot 3
++0x0029cdb0 = [16-bit BE] Left Team Char ID for slot 3
 <br>
-+0x002abe7e= [16-bit BE] Current team Character 1 ID
++0x002abe7e = [16-bit BE] Current team Character 1 ID
 <br>
 | Team Icon | Team | Pic | Name | Height | Weight | Hex ID |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
