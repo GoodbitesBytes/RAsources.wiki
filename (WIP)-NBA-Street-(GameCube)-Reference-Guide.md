@@ -136,9 +136,12 @@
 | <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player jason terry 64" src="https://github.com/user-attachments/assets/e0700d33-c327-4053-b1f5-0d4beff3e42a" /> | Jason Terry | 6'2" | 176 lbs | 0x02 |
 | <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player toni kukoc" src="https://github.com/user-attachments/assets/e886bf1b-2e94-4c09-aa23-90507299d23a" /> | Toni Kukoc | 6'11" | 235 lbs | 0x03 |
 | <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player alan henderson" src="https://github.com/user-attachments/assets/72af42cd-af8e-401a-b83e-a812a594044d" /> | Alan Henderson | 6'9" | 235 lbs | 0x04 |
+| <img width="64" height="64" alt="team bosston 64" src="https://github.com/user-attachments/assets/a92d2e2b-acc8-4a91-8990-e0630e0d92da" /> | Boston Celtics | <img width="64" height="64" alt="player paul pierce" src="https://github.com/user-attachments/assets/3915cfcf-d343-4cb2-b4f7-08a34217c8e2" /> | Paul Pierce | 6'6" | 230 lbs | 0x05 |
 
 
-┌──────────────────────────────
+
+┌────────────────────
+──────────
 |      ─ Table of Characters ─
 ├──────────────────────────────
 
