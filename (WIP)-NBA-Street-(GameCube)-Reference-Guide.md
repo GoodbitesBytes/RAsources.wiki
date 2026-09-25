@@ -3,8 +3,10 @@
 NBA Street (USA) <img width="69" height="10" alt="redump" src="https://github.com/user-attachments/assets/836316c5-9a8a-4584-b99a-c4a6691f8d97" />
 <br>
 RA Hash: 4bc25bfc8b6e80858170e9fee09a391f
+<br>
 
-## Teams
+---
+### Teams
 0x00
 <br>
 +0x0029cdb2 = [8-bit] Right Team selected
@@ -16,8 +18,10 @@ RA Hash: 4bc25bfc8b6e80858170e9fee09a391f
 | **Icon** | **Team** | **Hex ID** |
 | <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/a78de331-619e-4499-bce7-11669429f28e" /> | Atlanta Hawks | 0x00 | 
 | <img width="64" height="64" alt="team bosston 64" src="https://github.com/user-attachments/assets/e076e199-f923-4ccc-9863-afe5f0951f00" /> | Boston Celtics |  0x01 |
+<br>
 
-# Mode
+---
+### Mode
 0x00
 <br>
 +0x0029cda4 = [32-bit BE] Mode
@@ -33,9 +37,10 @@ RA Hash: 4bc25bfc8b6e80858170e9fee09a391f
 0x04=Street School
 <br>
 0xff=Misc. Loading
+<br>
 
-## Characters
-
+---
+### Characters
 0x00
 <br>
 +0x0029cda6 = [16-bit BE] Right Team Char ID for slot 1
