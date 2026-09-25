@@ -129,11 +129,14 @@
 <br>
 +0x002abe7e= [16-bit BE] Current team Character 1 ID
 <br>
-| Team Icon | Team | Pic | Name | Height | Weight | ID |
+| Team Icon | Team | Pic | Name | Height | Weight | Hex ID |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player shareef abdur-rahim 64x64" src="https://github.com/user-attachments/assets/e4265d51-7462-48a0-9ada-b155f9c13261" /> | Shareef Adbdur-Rahim | 6'9" | 230 lbs | 0x00 |
-| <img src="IMAGE_URL_2" width="100"> | Character 2 | Description here |
-| <img src="IMAGE_URL_3" width="100"> | Character 3 | Description here |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player theo ratliff 64" src="https://github.com/user-attachments/assets/fe850c0f-630b-4b50-a8b3-f678d58e84d7" /> | Theo Ratliff | 6'10" | 225 lbs | 0x01 |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player jason terry 64" src="https://github.com/user-attachments/assets/e0700d33-c327-4053-b1f5-0d4beff3e42a" /> | Jason Terry | 6'2" | 176 lbs | 0x02 |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player toni kukoc" src="https://github.com/user-attachments/assets/e886bf1b-2e94-4c09-aa23-90507299d23a" /> | Toni Kukoc | 6'11" | 235 lbs | 0x03 |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player alan henderson" src="https://github.com/user-attachments/assets/72af42cd-af8e-401a-b83e-a812a594044d" /> | Alan Henderson | 6'9" | 235 lbs | 0x04 |
+
 
 ┌──────────────────────────────
 |      ─ Table of Characters ─
