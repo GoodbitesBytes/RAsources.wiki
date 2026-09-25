@@ -128,10 +128,17 @@
 <br>
 <br>
 +0x002abe7e= [16-bit BE] Current team Character 1 ID
+<br>
+| Team Icon | Team | Pic | Name | Height | Weight | ID |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <img width="64" height="64" alt="team atlanta 64x64" src="https://github.com/user-attachments/assets/515782f6-8c6f-4a2e-a2a8-e4eea83dc7a5" /> | Atlanta Hawks | <img width="64" height="64" alt="player shareef abdur-rahim 64x64" src="https://github.com/user-attachments/assets/e4265d51-7462-48a0-9ada-b155f9c13261" /> | Shareef Adbdur-Rahim | 6'9" | 230 lbs | 0x00 |
+| <img src="IMAGE_URL_2" width="100"> | Character 2 | Description here |
+| <img src="IMAGE_URL_3" width="100"> | Character 3 | Description here |
 
 ┌──────────────────────────────
 |      ─ Table of Characters ─
 ├──────────────────────────────
+
 ├── 0x00 = shareef abdur-rahim ──
 | atlanta
 | 6'9"
